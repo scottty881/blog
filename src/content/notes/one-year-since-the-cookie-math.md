@@ -1,12 +1,9 @@
 ---
-title: "One year since the cookie math"
+title: "One year ago, I asked chatgpt to plan out christmas cookies"
 date: 2026-11-29
 ---
 
-<!-- Starter outline: facts only. Replace with your own words, then delete the bullets. -->
+We made a couple hundred cookies of various types last year, and I asked chatgpt to plan out the buy list and plan the bake order. It went well, particularly in doing the math for buying larger quantities of chocolate and other baking supplies. I thought this project would kick start AI usage in the house, a year later, I'm still the only AI user in the house.
 
-- Almost one year since your first real-world AI use
-- The task: working out how much of each ingredient to buy for cookies
-- Which cookies, for what, how much scaling: TODO
-- Did the math hold up: TODO
-- Where it's gone since (e.g. the Obsidian household vault, the test-suite audit): TODO
+Throwback to when LLMs loved to output emoji(from the old project thread):
+<img width="549" height="169" alt="image" src="https://github.com/user-attachments/assets/8bc84729-1295-4ad1-b877-3ab52e09a3e6" />
