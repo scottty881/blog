@@ -3,7 +3,7 @@ const year = new Date().getFullYear();
 ---
 
 <footer class="footer">
-  <p>&copy; {year} Scott Tsuchiyama. All rights reserved.</p>
+  <p>&copy; {year} Scott Tsuchiyama. All rights reserved. · <a href={`${import.meta.env.BASE_URL}rss.xml`}>RSS</a></p>
 </footer>
 
 <style>
@@ -11,6 +11,10 @@ const year = new Date().getFullYear();
     margin-top: var(--space-2xl);
     padding: var(--space-lg) 0;
     border-top: 1px solid var(--color-border);
+  }
+
+  .footer a {
+    color: inherit;
   }
 
   .footer p {

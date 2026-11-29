@@ -13,7 +13,7 @@ There are two streams, and the homepage shows both in one feed sorted by date.
 | **Notes** | Short ideas, quick experiments, things in progress | `src/content/notes/` | `/notes/<slug>` |
 | **Posts** | Longer, more considered writing | `src/content/posts/` | `/posts/<slug>` |
 
-Each stream also has an index page (`/notes`, `/posts`), and there's an About page at `/about` (`src/pages/about.astro`).
+Both streams are in one RSS feed at `/rss.xml` (`src/pages/rss.xml.ts`), with full content. Each stream also has an index page (`/notes`, `/posts`), and there's an About page at `/about` (`src/pages/about.astro`).
 
 ## Writing a new note or post
 
