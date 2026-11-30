@@ -1,7 +1,7 @@
 // Site-wide identity, shared by pages, the RSS feed and scripts/atproto-sync.mjs.
 export const SITE_URL = "https://1tsu.net";
 export const SITE_DESCRIPTION =
-  "Thoughts and experiments with AI, from a software engineer in Seattle. Written by a human, not by AI.";
+  "Thoughts and experiments with AI, from a software engineer in Seattle. No AI-generated content.";
 
 export const AUTHOR = {
   "@type": "Person",
