@@ -1,12 +1,13 @@
 // Standard.site (AT Protocol) identifiers, shared by the Astro build and
 // scripts/atproto-sync.mjs so both agree on every record URI.
 import { createHash } from "node:crypto";
+import { SITE_URL, SITE_DESCRIPTION } from "./site.mjs";
 
 export const DID = "did:plc:7cuf264sl2mmhdyijueif5ip";
-export const SITE_URL = "https://1tsu.net";
+export { SITE_URL };
 export const PUBLICATION = {
   name: "Scott Tsuchiyama",
-  description: "Thoughts and experiments with AI, from a software engineer in Seattle.",
+  description: SITE_DESCRIPTION,
 };
 
 const B32 = "234567abcdefghijklmnopqrstuvwxyz";
