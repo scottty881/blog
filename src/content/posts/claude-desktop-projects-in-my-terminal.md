@@ -6,9 +6,9 @@ date: 2026-12-01
 
 ## The mess
 
-I juggle multiple repositories attached to multiple Claude accounts and have been searching for solutions to make this easier to manage. For most of the past month, I had settled on using the Claude desktop Projects feature (the newer version), with each repository as its own "Project". That setup left me with one main thread for each Project and Claude would spin threads up and down as needed inside of each Project to do various tasks. This works great, but the easiest version of this had all of my projects in one Claude account which left me susceptible to running out of tokens and then all of my work is stalled. The obvious fix is to spin out to more instances but as soon as I got to multiple Claude desktop apps or a browser tab per Claude account going, it got too complicated and productivity bombed.
+I juggle multiple repositories attached to multiple Claude accounts and have been searching for solutions to make this easier to manage. For most of the past month, I had settled on using the Claude desktop [Projects feature](https://code.claude.com/docs/en/claude-projects) (the newer version), with each repository as its own "Project". That setup left me with one main thread for each Project and Claude would spin threads up and down as needed inside of each Project to do various tasks. This works great, but the easiest version of this had all of my projects in one Claude account which left me susceptible to running out of tokens and then all of my work is stalled. The obvious fix is to spin out to more instances but as soon as I got to multiple Claude desktop apps or a browser tab per Claude account going, it got too complicated and productivity bombed.
 
-I started playing with Rex from superlogical and realized that it has a lot of the features needed to replicate what I was doing in the Claude desktop app.
+I started playing with [Rex](https://www.superlogical.com/rex) from superlogical and realized that it has a lot of the features needed to replicate what I was doing in the Claude desktop app.
 
 ## My requirements
 
