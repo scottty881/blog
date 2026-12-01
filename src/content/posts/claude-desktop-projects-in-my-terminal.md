@@ -25,7 +25,7 @@ In practice, Claude wrote a wrapper script for Rex to accomplish the task, but t
 
 <figure>
   <img src="/images/rex-workstreams/project-sidebar.webp" width="450" alt="The Rex sidebar for one project, habits: a main thread, three children threads (fix-streak-step, habits-stats and list-json-flag), and a thread branched off main" />
-  <figcaption>TODO: caption</figcaption>
+  <figcaption>The Rex sidebar demonstrating my test project.</figcaption>
 </figure>
 
 <figure>
