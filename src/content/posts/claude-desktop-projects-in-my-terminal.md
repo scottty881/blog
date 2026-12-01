@@ -36,6 +36,6 @@ What was built here in practice was that Claude wrote a [wrapper script for Rex]
 
 ## Closing
 
-After getting my Rex invite and installing it on all of my devices, I didn't have a clear vision on how Rex was going to be useful to me. But then I remembered that my current multi Claude account situation is untenable and needed a fix. The Rex experience on my phone is nice enough (there were some bugs but the app itself was just released), my work is now all portable and I'm using the accounts I should be using for my various work. I've changed how I work as the tools evolve, but this all at least works for now.
+After getting my Rex invite and installing it on all of my devices, I didn't have a clear vision on how Rex was going to be useful to me. But then I remembered that my current multi Claude account situation is untenable and needed a fix. The Rex experience on my phone is nice enough (there were some bugs but the app itself was just released), my work is now all portable and I'm optimizing my account usage. I've changed how I work as the tools evolve, so when this evolves I'll post again.
 
 
