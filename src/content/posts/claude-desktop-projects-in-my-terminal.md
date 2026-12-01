@@ -31,7 +31,7 @@ What was built here in practice was that Claude wrote a wrapper script for Rex t
 
 <figure>
   <img src="/images/rex-workstreams/project-sidebar.webp" width="450" alt="The Rex sidebar for one project, habits: a main thread; three children threads named Streak bug, Stats command and JSON output; and a thread branched off main named Keep Python 3.9?" />
-  <figcaption>The Rex sidebar demonstrating my test project.</figcaption>
+  <figcaption>The Rex sidebar demonstrating my test project called Habits.</figcaption>
 </figure>
 
 ## Closing
