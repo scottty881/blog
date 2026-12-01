@@ -21,7 +21,8 @@ I started playing with Rex from superlogical and realized that it has a lot of t
 
 ## How it turned out
 
-In practice, Claude wrote a wrapper script for Rex to accomplish the task, but the wrapper script is hidden from me. I'm operating in the main thread which is a Rex session or the children threads(also Rex sessions) and Claude has been instructed on the structure of how this all works. Meaning, Claude knows what to do if I ask for a new thread on a topic or ask for an update from the main thread. The Rex server and the main sessions for each project running on an always on desktop computer so the work continues while I am away. Often, I start every morning asking the main session what is going on and what needs attention. So the main thread having access to all of the children threads is important. It's worth noting that my threads are mostly planning or tracking in flight work, I have a separate tool that I use for implementing the work that I'll post about soon.
+Within Rex, if I am starting new work, I'll open the main tab and then enter my starter prompt. A new Rex tab will appear and I'll jump into that to continue working on that topic. If I'm checking up on work, I'll either head to the specific thread that work was in, or I'll generally ask in the main thread, "what needs attention?". This fits how I was using the Claude desktop app.
+What happened here in practice was that, Claude wrote a wrapper script for Rex to accomplish the task, but I am not directly invoking that wrapper script, Claude is. The Rex server and the main sessions for each project running on an always on desktop computer so the work continues while I am away. It's worth noting that my threads are mostly planning or tracking in flight work, I have a separate tool that I use for implementing the work that I'll post about soon.
 
 <figure>
   <img src="/images/rex-workstreams/project-sidebar.webp" width="450" alt="The Rex sidebar for one project, habits: a main thread; three children threads named Streak bug, Stats command and JSON output; and a thread branched off main named Keep Python 3.9?" />
@@ -30,6 +31,6 @@ In practice, Claude wrote a wrapper script for Rex to accomplish the task, but t
 
 ## Closing
 
-After getting my Rex invite and installing it on all of my devices, I didn't have a clear vision on how Rex was going to be useful to me. But then I remembered that my current multi Claude account situation is untenable and needed a fix. The Rex experience on my phone is nice enough, my work is now all portable and I'm using the accounts I should be using for my various work. I've changed how I work as the tools evolve, but this all at least works for me now.
+After getting my Rex invite and installing it on all of my devices, I didn't have a clear vision on how Rex was going to be useful to me. But then I remembered that my current multi Claude account situation is untenable and needed a fix. The Rex experience on my phone is nice enough, my work is now all portable and I'm using the accounts I should be using for my various work. I've changed how I work as the tools evolve, but this all at least works for now.
 
 
