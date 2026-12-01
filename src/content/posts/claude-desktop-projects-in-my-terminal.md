@@ -23,7 +23,7 @@ I started playing with Rex from superlogical and realized that it has a lot of t
 
 Within Rex, if I am starting new work, I'll open the main tab and then enter my starter prompt, something in the spirit of, "Start a thread for the migration". A new Rex tab will appear and I'll jump into that to continue working on that topic. If I'm checking up on work, I'll either head to the specific thread that work was in, or I'll generally ask in the main thread, "what needs attention?". This fits how I was using the Claude desktop app.
 
-Each of my repositories I work in has its own main tab and Rex's sidebar groups all of the threads by repository. Each Rex tab is based off of its own login for Claude (some do share but I have control). I'm largely using Claude connectors to auth into the various work tools but I can also set up per directory .env files for the tools that don't work for.
+Each of my repositories I work in has its own main tab and Rex's sidebar groups all of the threads by repository. Each Rex tab is based off of its own login for Claude (some do share but I have control). I'm largely using Claude connectors to auth into the various work tools but I also run these all in their project's devenv shell so they get some secrets that way as well.
 
 I also can highlight a line of text and with a shortcut spin up a thread to discuss that line with all of the context of the surrounding text (see screenshot).
 
