@@ -23,6 +23,12 @@ I started playing with Rex from superlogical and realized that it has a lot of t
 
 In practice, Claude wrote a wrapper script for Rex to accomplish the task, but the wrapper script is hidden from me. I'm operating in the main thread which is a Rex session or the children threads(also Rex sessions) and Claude has been instructed on the structure of how this all works. Meaning, Claude knows what to do if I ask for a new thread on a topic or ask for an update from the main thread. The Rex server and the main sessions for each project running on an always on desktop computer so the work continues while I am away. Sadly, I start every morning asking the main session what is going on and what needs attention. So the main thread having access to all of the children threads is important.
 
+![Rex window showing a project's sidebar with a main thread, three task threads and a forked thread, next to the main thread's status table and merge plan for the three tasks](/images/rex-workstreams/main-thread.webp)
+
+![A task thread showing its diff for a one-line bug fix with new tests, followed by its summary that all five tests pass](/images/rex-workstreams/task-thread.webp)
+
+![A thread forked from the main thread, starting with a quoted line from the main thread's report and a follow-up question, answered using the parent conversation's context](/images/rex-workstreams/forked-thread.webp)
+
 ## Closing
 
 After getting my Rex invite and installing it on all of my devices, I didn't have a clear vision on how Rex was going to be useful to me. But then I remembered that my current multi Claude account situation is untenable and needed a fix. I really need one place to keep track of all of the work in flight
