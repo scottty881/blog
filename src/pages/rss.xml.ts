@@ -1,6 +1,7 @@
 import rss from "@astrojs/rss";
 import { getCollection } from "astro:content";
 import type { APIContext } from "astro";
+import { SITE_DESCRIPTION } from "../lib/site.mjs";
 
 export async function GET(context: APIContext) {
   const entries = [
@@ -10,7 +11,7 @@ export async function GET(context: APIContext) {
 
   return rss({
     title: "Scott Tsuchiyama",
-    description: "Thoughts and experiments with AI, from a software engineer in Seattle.",
+    description: SITE_DESCRIPTION,
     site: context.site!,
     items: entries.map((entry) => ({
       title: entry.data.title,

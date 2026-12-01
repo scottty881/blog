@@ -38,6 +38,14 @@ The body, in regular Markdown.
 - **Notes** require `title` and `date`; `description` is optional.
 - The filename becomes the URL slug.
 - Use `.mdx` instead of `.md` to embed components.
+- To caption an image, write it as a figure. Markdown images have no caption, and Astro's default Markdown processor doesn't run rehype plugins, so use HTML (it works in `.md` and `.mdx`):
+
+  ```html
+  <figure>
+    <img src="/images/shot.webp" alt="What the image shows, for screen readers" />
+    <figcaption>The caption everyone reads.</figcaption>
+  </figure>
+  ```
 
 There are no drafts: anything on `main` is published. Keep unfinished pieces on a branch.
 

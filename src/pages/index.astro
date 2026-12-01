@@ -3,6 +3,7 @@ import Layout from "../components/Layout.astro";
 import Heading from "../components/Heading.astro";
 import EntryList from "../components/EntryList.astro";
 import { getCollection } from "astro:content";
+import { SITE_DESCRIPTION, AUTHOR } from "../lib/site.mjs";
 
 const entries = [
   ...(await getCollection("posts")),
@@ -14,6 +15,8 @@ const jsonLd = {
   "@type": "WebSite",
   "name": "Scott's Blog",
   "url": Astro.site?.href,
+  "description": SITE_DESCRIPTION,
+  "author": AUTHOR,
 };
 ---
 

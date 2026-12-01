@@ -3,6 +3,7 @@ import Layout from "../../components/Layout.astro";
 import Article from "../../components/Article.astro";
 import { getCollection, render } from "astro:content";
 import { documentUri } from "../../lib/atproto.mjs";
+import { AUTHOR } from "../../lib/site.mjs";
 
 export async function getStaticPaths() {
   const notes = await getCollection("notes");
@@ -28,13 +29,9 @@ const jsonLd = {
     "@type": "WebPage",
     "@id": noteUrl,
   },
-  "author": {
-    "@type": "Organization",
-    "name": "Scott Tsuchiyama",
-    "url": "https://1tsu.net",
-  },
+  "author": AUTHOR,
   "publisher": {
-    "@type": "Organization",
+    "@type": "Person",
     "name": "Scott Tsuchiyama",
     "url": "https://1tsu.net",
   },
