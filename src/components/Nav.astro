@@ -9,7 +9,7 @@ const path = Astro.url.pathname;
 ---
 
 <nav class="nav">
-  <a href={base} class="nav-brand">Blog</a>
+  <a href={base} class="nav-brand">Scott's Blog</a>
   <div class="nav-links">
     {links.map(({ href, label }) => (
       <a href={href} class:list={{ active: path.startsWith(href) }}>{label}</a>

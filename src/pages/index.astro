@@ -13,18 +13,18 @@ const entries = [
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": "Blog",
+  "name": "Scott's Blog",
   "url": Astro.site?.href,
   "description": SITE_DESCRIPTION,
   "author": AUTHOR,
 };
 ---
 
-<Layout title="Blog">
+<Layout title="Scott's Blog">
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
   <section class="home">
     <header class="home-header">
-      <Heading as="h1">Blog</Heading>
+      <Heading as="h1">Scott's Blog</Heading>
     </header>
     <EntryList entries={entries} showKind />
   </section>
