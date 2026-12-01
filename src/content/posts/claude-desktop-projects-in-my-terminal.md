@@ -24,17 +24,12 @@ I started playing with Rex from superlogical and realized that it has a lot of t
 In practice, Claude wrote a wrapper script for Rex to accomplish the task, but the wrapper script is hidden from me. I'm operating in the main thread which is a Rex session or the children threads(also Rex sessions) and Claude has been instructed on the structure of how this all works. Meaning, Claude knows what to do if I ask for a new thread on a topic or ask for an update from the main thread. The Rex server and the main sessions for each project running on an always on desktop computer so the work continues while I am away. Often, I start every morning asking the main session what is going on and what needs attention. So the main thread having access to all of the children threads is important. It's worth noting that my threads are mostly planning or tracking in flight work, I have a separate tool that I use for implementing the work that I'll post about soon.
 
 <figure>
-  <img src="/images/rex-workstreams/main-thread.webp" alt="Rex window for one project. Highlighted: the main thread and three children threads in the sidebar, a child thread branched off main, and the main thread's table reporting each child thread's commit and result" />
+  <img src="/images/rex-workstreams/project-sidebar.webp" width="450" alt="The Rex sidebar for one project, habits: a main thread, three children threads (fix-streak-step, habits-stats and list-json-flag), and a thread branched off main" />
   <figcaption>TODO: caption</figcaption>
 </figure>
 
 <figure>
-  <img src="/images/rex-workstreams/task-thread.webp" alt="A child thread's tab. Highlighted: the thread in the sidebar, its one-line bug fix in the diff, and its report back to the main thread that the fix is committed and all 5 tests pass" />
-  <figcaption>TODO: caption</figcaption>
-</figure>
-
-<figure>
-  <img src="/images/rex-workstreams/forked-thread.webp" alt="A child thread branched off the main thread. Highlighted: the thread in the sidebar, a quoted line from the main thread plus a question, and the start of an answer that draws on the whole main thread conversation" />
+  <img src="/images/rex-workstreams/status-report.webp" width="600" alt="The main thread's status report: all three tasks are done and committed on their own branches, with a table of each child thread's commit and result" />
   <figcaption>TODO: caption</figcaption>
 </figure>
 
